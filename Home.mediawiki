@@ -1,7 +1,7 @@
 # Requirements
 ## Display
 * Original is 6.5"
- - Can PI foundation's 7" fit? (can I trim theirs)? Possibly find alternate 6.5" or 7" with resistive touch
+** Can PI foundation's 7" fit? (can I trim theirs)? Possibly find alternate 6.5" or 7" with resistive touch
 * Boot to Qt supports RPI
 ## Audio
 * Must support last configured audio source within seconds of power on
