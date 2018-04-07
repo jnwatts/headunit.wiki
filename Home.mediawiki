@@ -23,6 +23,7 @@
 == BT ==
 * AVRCP or BT HID for control?
 * http://processors.wiki.ti.com/index.php/CC256x
+** See http://processors.wiki.ti.com/index.php/CC256x_EVM_Platform for EVMs
 * May require MSP43x for easier integration (stack software)
 == GPS? ==
 == Power ==
