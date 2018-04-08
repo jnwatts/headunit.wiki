@@ -8,6 +8,7 @@
 ** BT
 ** AM/FM
 ** MP3
+
 = BT audio & control =
 * Get EVM and get proof-of-concept working
 = Display, backlight, buttons, LEDs =
