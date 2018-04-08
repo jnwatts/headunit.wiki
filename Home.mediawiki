@@ -1,4 +1,15 @@
 = Requirements =
+== Vehicle interface ==
+* Need to re-use main connector
+** Speaker traces are clearly visible: Can I re-use driver chip, or do I just cut its leads and solder to them?
+*** P/N pairs? Or shared ground? Identify and map
+** 12V always + switched
+** CAN H/L
+** Aux in
+* Buttons are simple 10-pin 0.1" cable x2 (need to rev-eng. the dials though)
+* Screen could maybe be used as is?
+* SD-card slot should be easy to re-use (media storage? OS? Hrm... maybe a small SSD?)
+
 == Display ==
 * Original is 6.5"
 ** Can PI foundation's 7" fit? (can I trim theirs)? Possibly find alternate 6.5" or 7" with resistive touch
