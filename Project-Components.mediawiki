@@ -13,6 +13,7 @@
 * Get EVM and get proof-of-concept working
 = Display, backlight, buttons, LEDs =
 * Find existing display that fits, or try to find pin out of existing display?
+* Looks like "7 inch" display is a pretty standard thing: OEM compatibles claim to be "7 inch", and report 165x100mm to the edge. This matches every 7" LCD I can find. Next need to decide on and order something I think can fit.
 = CAN interface =
 * ??
 = Operating System(s) =
