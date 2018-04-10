@@ -1,9 +1,14 @@
 = Requirements =
 == Vehicle interface ==
 * Need to re-use main connector
+** **Any idea what the connector is?**
+** **Is there an after market head unit adapter out there? This might help us figure out the pin out and the connector make.**
 ** Speaker traces are clearly visible: Can I re-use driver chip, or do I just cut its leads and solder to them?
+*** **It sounds like we want to replace most of the baseboard so maybe this doesn't matter much? There are a bunch of good Class-D amps from TI out there.** 
 *** P/N pairs? Or shared ground? Identify and map
+**** **The speakers are PN, which will work well for Class-D.**
 ** 12V always + switched
+*** **T15 and T30 for the super nerds https://en.wikipedia.org/wiki/DIN_72552**
 ** CAN H/L
 ** Aux in
 * Buttons are simple 10-pin 0.1" cable x2 (need to rev-eng. the dials though)
@@ -19,34 +24,47 @@
 * Must support last configured audio source within seconds of power on
 * All audio functionality (including buttons) independent of display
 ** If RPI not yet booted or broken, MUST control: power, audio volume and sources (AUX and BT at min, maybe AM/FM?)
+*** **This might be difficult. The volume is a rotary encoder so all of the volume control needs to be done by the RPI. Does this mean something different than I think?** 
 ** Audio codec must remain disabled until MAIN CPU is online, and go hi-z if MAIN CPU shuts down
+*** **Shouldn't be a big deal.**
 * https://www.amazon.com/dp/B004S50ZDA/?coliid=I22W6CQ0D5FRIL&colid=36WMYZC8MTQNR&psc=1&ref_=lv_ov_lig_dp_it
+** **There are a bunch of TI Class-D amps on the market that'll do the trick.**
 * 2x https://www.amazon.com/dp/B000LP4RMG/?coliid=IBB4Y1DHQ4VWQ&colid=36WMYZC8MTQNR&psc=0&ref_=lv_ov_lig_dp_it
+** **Could implement this on the baseboard.**
 * Must support individual level control for each quadrant (fade/balance)
 * Sources:
 ** AUX: Analog
 ** BT: I2S
 ** MP3: Analog? I2S? M3 or RPI?
+*** **MP3 via SD? CD?**
 ** RADIO: Analog
 * Could use I2S 4ch 2:1 MUX to select between BT/RPI/M3
 * M3 might be able to take I2S in and output again?
+* **What about CD?**
 == CAN-bus ==
 * mcp2515?
+** **HVDA551 maybe? Any need for CAN FD?**
 == Radio ==
 * https://www.sparkfun.com/products/12938 ? Si4703
+** **Looks good**
 ** Neat, supports digital info too!
 == BT ==
+* **What exactly do you want the BT to do? Just have audio playback capability?**
 * AVRCP or BT HID for control?
 * http://processors.wiki.ti.com/index.php/CC256x
 ** See http://processors.wiki.ti.com/index.php/CC256x_EVM_Platform for EVMs
 * May require MSP43x for easier integration (stack software)
+** **WL1837MOD might be a decent choice as well?**
 == GPS? ==
+* **We can talk about this off line**
 == Power ==
 * System must be tolerant of either or both MAIN + RPI being unavailable
+** **What exactly does this mean?**
 * PM CPU must be able (default?) power up both MAIN & RPI, expecting MAIN to be ready first nominally
 * PM must have WD for both RPI and MAIN
 * If RPI works but not MAIN, RPI must be able to reflash MAIN
 * If MAIN works but not RPI, MAIN must handle at least volume and minimal source selection
+* **I have a bunch of questions here. Maybe you can clear up some of this for me.**
 == FW update ==
 * RPI:
 ** Boot from USB stored inside unit (program GPIO & USB boot OTP bits, use GPIOs to strap boot mode)
