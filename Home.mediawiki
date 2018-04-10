@@ -22,6 +22,7 @@
 ** Audio codec must remain disabled until MAIN CPU is online, and go hi-z if MAIN CPU shuts down
 * https://www.amazon.com/dp/B004S50ZDA/?coliid=I22W6CQ0D5FRIL&colid=36WMYZC8MTQNR&psc=1&ref_=lv_ov_lig_dp_it
 * 2x https://www.amazon.com/dp/B000LP4RMG/?coliid=IBB4Y1DHQ4VWQ&colid=36WMYZC8MTQNR&psc=0&ref_=lv_ov_lig_dp_it
+* Must support individual level control for each quadrant (fade/balance)
 * Sources:
 ** AUX: Analog
 ** BT: I2S
