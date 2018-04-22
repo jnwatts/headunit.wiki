@@ -1,3 +1,7 @@
+[[https://github.com/jnwatts/headunit/raw/master/Head-unit.png]]
+[[https://github.com/jnwatts/headunit/raw/master/System%20design%201.png]]
+[[https://github.com/jnwatts/headunit/raw/master/System%20design%202.png]]
+
 = Requirements =
 == Vehicle interface ==
 * Need to re-use main connector
