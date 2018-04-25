@@ -68,6 +68,7 @@
 * May require MSP43x for easier integration (stack software)
 ** '''WL1837MOD might be a decent choice as well?'''
 *** WiLink is a little too high level I think, may require a huge investment in software to get working. I think the MSP+CC256x scenario above already has AVRCP-slave and A2DP-receive in reference examples, meaning I just need to expose the AVRCP controls, and route the I2S to the audio codec.
+* Microchip RN52 should cover all of A2DP, AVRCP and hands-free for $25: https://learn.sparkfun.com/tutorials/rn-52-bluetooth-hookup-guide
 == GPS? ==
 * '''We can talk about this off line'''
 ** Stretch goal, almost certainly going to be USB based off of DISPLAY CPU as future upgrade
