@@ -30,3 +30,8 @@ export QT_QPA_GENERIC_PLUGINS=tslib
 export TSLIB_TSDEVICE=/dev/input/by-id/usb-Microchip_Technology_Inc._AR1100_HID-MOUSE-event-mouse
 ```
 
+# Display resolution
+PI's built in modes do not include 800x480. Edit /boot/config.txt:
+```
+hdmi_cvt=800 480 60
+```
