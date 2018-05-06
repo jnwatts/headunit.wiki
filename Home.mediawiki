@@ -25,6 +25,7 @@
 == Display ==
 * Original is 6.5"
 ** Can PI foundation's 7" fit? (can I trim theirs)? Possibly find alternate 6.5" or 7" with resistive touch
+** Nope, 7" definitely too large, will lose all buttons. Found some 6.5" + resistive touch on ebay, but will need to design (or tweak adafruit?) TFP401 LCD/HDMI board.
 * Boot to Qt supports RPI
 == Audio ==
 * Must support last configured audio source within seconds of power on
