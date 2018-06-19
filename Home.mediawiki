@@ -91,6 +91,8 @@
 ** Update via SPI to Main's storage device: Either SD or EEPROM
 
 = Processors =
+May be able to replace TVP+RPI+M3 with iMXRT1050 or 1020? Depends on GUI toolkit, linux dev-host and layout difficulties (SDRAM/DDR layout??)
+
 * RPI
 ** Display
 ** Fall-back plan for MP3 playback
