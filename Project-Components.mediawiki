@@ -1,5 +1,7 @@
 = GUI =
 * Qt?
+* Embedded-wizard.de?
+
 = Audio in/out & speaker driver =
 * Reuse existing driver?
 ** Already connected to main harness, easier to hack in low-power audio signals rather than the high-power
