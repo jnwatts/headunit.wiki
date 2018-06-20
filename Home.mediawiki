@@ -52,6 +52,14 @@
 * M3 might be able to take I2S in and output again?
 * '''What about CD?'''
 ** No interest in CD input: AUX could be used with trunk mounted disk changer if someone wanted?
+
+Looking closer at codecs in general, it seems that very few codecs will do the channel mixing I need. In light of this, I will need a solution that can combine a mix of analog (Radio + AUX) and I2S (BT, maybe also MP3).
+
+Questions:
+* Can I bring in 3-4x different I2S into single DSP?
+* Cheaper to use 2x 24bit ADC w/ I2S or analog mux to single ADC? (DSP with ADC built-in might push the latter)
+* Need to find codec with I2S input and 4ch single ended outputs. (May need to I2S->DAC or DSP with built-in DAC?)
+
 == CAN-bus ==
 * mcp2515?
 ** '''HVDA551 maybe? Any need for CAN FD?'''
