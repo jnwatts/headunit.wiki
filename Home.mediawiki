@@ -100,7 +100,8 @@ Questions:
 ** Update via SD: card-detect tied to SD boot enable. Worst-case recovery boot from SD, normal case read update package
 * Main CPU:
 ** Update via SPI to Main's storage device: Either SD or EEPROM
-
+== Time ==
+* Need to select a suitable RTC (stretch: Atomic and/or GPS? :-D)
 = Processors =
 May be able to replace TVP+RPI+M3 with iMXRT1050 or 1020? Depends on GUI toolkit, linux dev-host and layout difficulties (SDRAM/DDR layout??)
 
