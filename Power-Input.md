@@ -3,3 +3,5 @@ Delayed enable for LM2956: https://www.falstad.com/circuit/circuitjs.html?cct=$+
 Also consider undervoltage lockout in combination. See http://www.ti.com/lit/ds/symlink/lm2596.pdf for both in section 8.3.
 
 Finally, combine with soft-latch transistors/fets to allow radio logic to stay on as long as desired, then switch off.
+
+Cheap testing supply: https://www.amazon.com/gp/product/B01GJ0SC2C/ref=ox_sc_act_title_1?smid=A2NZAVPM3IAH4E&psc=1
