@@ -60,6 +60,11 @@ Questions:
 * Cheaper to use 2x 24bit ADC w/ I2S or analog mux to single ADC? (DSP with ADC built-in might push the latter)
 * Need to find codec with I2S input and 4ch single ended outputs. (May need to I2S->DAC or DSP with built-in DAC?)
 
+* Apparently "codec" was the wrong thing to search for, "audio DSP" however *IS*: 
+** https://www.mouser.com/ProductDetail/511-STA311BTR
+** 8 channels in, 8 channels out, full mix & equalizer for all channels. Could connect 4 stereo inputs to up to 8 individual speakers (FL, FR, RR, RL, 4 unused outputs for future sub/tweeters/etc)
+** Couldn't find eval board for this or similar, so will want to make a stand-alone module to test & later integrate
+
 == CAN-bus ==
 * mcp2515?
 ** '''HVDA551 maybe? Any need for CAN FD?'''
